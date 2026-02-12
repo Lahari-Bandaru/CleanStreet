@@ -65,7 +65,7 @@ const Homepage = () => {
 
       
       <footer>
-        <p>&copy; 2025 CleanStreet. All rights reserved.</p>
+        <p>&copy; 2026 CleanStreet. All rights reserved.</p>
       </footer>
     </div>
   );
